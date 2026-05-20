@@ -1,0 +1,22 @@
+
+
+body{
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+section{
+  background-color: aqua;
+  height: 400px;
+  padding: 30px;
+  width: 430px;
+  border-radius: 20px;
+}
+.input input{
+    padding:15px ;
+    width: 300px;
+    margin-top: 50px;
+}
+
